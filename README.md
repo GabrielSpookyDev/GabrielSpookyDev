@@ -1,19 +1,12 @@
-# Hi! I'm Gabriel 🌙
+# Hi, I'm Gabriel 🌙
 
+Senior Backend Engineer | Rails / Go / TypeScript | Payments & Billing | Remote, Brazil (UTC-3)
 
-## Languages
-[![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,html,css,py,php,graphql&theme=dark)](https://skillicons.dev)
+## Languages & Frameworks
+[![My Skills](https://skillicons.dev/icons?i=ruby,go,typescript,nodejs,python&theme=dark)](https://skillicons.dev)
 
-## Frameworks/Libraries
-[![My Skills](https://skillicons.dev/icons?i=vue,nuxtjs,react,tailwind&theme=dark)](https://skillicons.dev)
+## Data & Infrastructure
+[![My Skills](https://skillicons.dev/icons?i=postgresql,redis,docker,kubernetes,terraform,aws&theme=dark)](https://skillicons.dev)
 
-## Tools
-[![My Skills](https://skillicons.dev/icons?i=vscode,github,git,docker,postman&theme=dark)](https://skillicons.dev)
-
-## Connect with me
-
-[<img alt="LinkedIn" align="center" height="60px" src="https://img.icons8.com/fluency/96/000000/linkedin.png"/>][linkedin]
-[<img alt="E-mail" align="center" height="60px" src="https://img.icons8.com/fluency/96/000000/gmail.png" />][gmail]
-
-[linkedin]: https://www.linkedin.com/in/spookyengineer/
-[gmail]: mailto:gabrielicmusa@gmail.com
+## Connect
+[LinkedIn](https://www.linkedin.com/in/gabriel-meireles-depaula) | gabriel.meireles@mikoshi.com.br
